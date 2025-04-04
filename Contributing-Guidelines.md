@@ -30,5 +30,20 @@ Anyone is welcome to review code although please ensure that you are respectful 
 
 Please only merge the PR if you have the leading contributions, this ensures the merge credit goes towards you. 
 
+## Keeping a Clean Codebase
 
+We are using [`eslint`](https://eslint.org/docs/latest/) and [`prettier`](https://prettier.io/docs/) to ensure that our code is consistent and free of common errors. Your code will be checked against the guidelines in the `CI-Pipeline` process so it is recommended to have those plugins installed. 
 
+**Documentation:**
+
+Strongly encourage everyone to use [`JSDoc`](https://jsdoc.app/), this ensures that other developers are able to understand your code. An example here:
+
+```ts
+/**
+ * Adds two numbers together
+ * @param {number} a - The first number
+ * @param {number} b - The second number
+ * @returns {number} The sum of the two numbers
+ */
+export const add = (a: number, b: number) => a + b
+```
