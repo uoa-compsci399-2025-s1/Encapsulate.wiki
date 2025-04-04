@@ -20,6 +20,10 @@ git checkout -b <branch name>
 ## Pull requests
 You must create a pull request whenever you'd like to merge to the `main` branch. This makes sure that required workflows are completed to ensure a healthy `main` branch. This also allows for reverts in the case of an accidental merge. 
 
+### Commit guidelines
+
+For good practice, it is recommended to use semantic commit messages, you can read more about them [here](https://sparkbox.com/foundry/semantic_commit_messages)
+
 ### Code review
 
 Always request a code review prior to merging to `main`! This ensures that any spottable errors are caught before they are merged. 
