@@ -67,10 +67,3 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 | id                | string                    | The MongoDB doc ID                           |                            |
 | description       | string                    | The question                                 | How old are you???         |
 
-## `QuestionResponse` collection
-
-| Field             | Type                      | Description                                  | Example Value              |
-|-------------------|---------------------------|----------------------------------------------|----------------------------|
-| id                | string                    | The MongoDB doc ID                           |                            |
-| response          | string                    | The question response                        | assagdfihdfudhf            |
-| question          | Question                  | The relation to the question                 |                            |
