@@ -6,12 +6,12 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 
 ## `user` collection
 
-| Field             | Type                   | Example Value     |
-|-------------------|------------------------|-------------------|
-| id                | string                 |                   |
-| firstName         | string                 | John              |
-| lastName          | string                 | Doe               |
-| email             | string                 | johndoe@gmail.com |
-| password          | string                 |                   |
-| role              | client\|admin\|student | member            |
-| image             | Media                  |                   |
+| Field             | Type                   | Description                 | Example Value     |
+|-------------------|------------------------|-----------------------------|-------------------|
+| id                | string                 | The MongoDB doc ID          |                   |
+| firstName         | string                 | The first name of the user  | John              |
+| lastName          | string                 | The last name of the user   | Doe               |
+| email             | string                 | The email of the user       | johndoe@gmail.com |
+| password          | string                 | The password of the user    |                   |
+| role              | admin\|client\|student | The role of the user        | student           |
+| image             | Media                  | Optional profile image      |                   |
