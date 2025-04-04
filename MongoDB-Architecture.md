@@ -4,7 +4,7 @@ Refer to the following [link](https://payloadcms.com/docs/configuration/collecti
 
 Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relationship) to see how relationships can work between different collections. 
 
-## `user` collection
+## `User` collection
 
 | Field             | Type                   | Description                 | Example Value     |
 |-------------------|------------------------|-----------------------------|-------------------|
@@ -16,7 +16,7 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 | role              | admin\|client\|student | The role of the user        | student           |
 | image             | Media                  | Optional profile image      |                   |
 
-## `semester` collection
+## `Semester` collection
 
 | Field             | Type                   | Description                                  | Example Value              |
 |-------------------|------------------------|----------------------------------------------|----------------------------|
@@ -27,3 +27,50 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 | startDate         | timestamp              | The actual start date of a semester          | 1 January 1970 at 00:00:00 |
 | endDate           | timestamp              | The actual end date of a semester            | 1 January 1970 at 00:00:00 |
 
+## `Project` collection
+
+| Field             | Type                      | Description                                  | Example Value              |
+|-------------------|---------------------------|----------------------------------------------|----------------------------|
+| id                | string                    | The MongoDB doc ID                           |                            |
+| number            | number                    | The admin assigned project number            | 15                         |
+| name              | string                    | The project name                             | A very cool project        |
+| client            | User[]                    | The project clients                          |                            |
+| description       | string                    | The description of the project               | asdssdasdasdaas            |
+| attachments       | Attachment[]              | Project attachments, limit of 5              |                            |
+| status            | pending|accepted|rejected | The project status                           | pending                    |
+| semester          | Semester                  | The semester this project is related to      |                            |
+| published         | boolean                   | Whether or not the project is published      | false                      |
+| deadline          | timestamp                 | Latest date to publish this project          | 1 January 1970 at 00:00:00 |
+| timestamp         | timestamp                 | Time this project was created                | 1 January 1970 at 00:00:00 |
+| formResponse      | FormResponse              | The relation to the form response            |                            |
+
+## `Form` collection
+
+| Field             | Type                      | Description                                  | Example Value              |
+|-------------------|---------------------------|----------------------------------------------|----------------------------|
+| id                | string                    | The MongoDB doc ID                           |                            |
+| name              | string                    | The project name                             | Encapsulate the best       |
+| client            | User[]                    | The list of project client                   |                            |
+| questions         | Question[]                | The list of form questions                   |                            |
+
+## `FormResponse` collection
+
+| Field             | Type                      | Description                                  | Example Value              |
+|-------------------|---------------------------|----------------------------------------------|----------------------------|
+| id                | string                    | The MongoDB doc ID                           |                            |
+| questionResponses | QuestionResponse[]        | The list of question responses               |                            |
+
+## `Question` collection
+
+| Field             | Type                      | Description                                  | Example Value              |
+|-------------------|---------------------------|----------------------------------------------|----------------------------|
+| id                | string                    | The MongoDB doc ID                           |                            |
+| description       | string                    | The question                                 | How old are you???         |
+
+## `QuestionResponse` collection
+
+| Field             | Type                      | Description                                  | Example Value              |
+|-------------------|---------------------------|----------------------------------------------|----------------------------|
+| id                | string                    | The MongoDB doc ID                           |                            |
+| response          | string                    | The question response                        | assagdfihdfudhf            |
+| question          | Question                  | The relation to the question                 |                            |
