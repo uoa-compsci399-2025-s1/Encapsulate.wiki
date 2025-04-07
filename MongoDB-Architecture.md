@@ -58,7 +58,7 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 | Field             | Type                      | Description                                  | Example Value              |
 |-------------------|---------------------------|----------------------------------------------|----------------------------|
 | id                | string                    | The MongoDB doc ID                           |                            |
-| description       | string                    | The question                                 | How old are you???         |
+| question          | string                    | The question                                 | How old are you???         |
 
 ## `FormResponse` collection
 
