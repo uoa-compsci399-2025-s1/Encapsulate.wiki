@@ -32,15 +32,15 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 | Field             | Type                      | Description                                  | Example Value              |
 |-------------------|---------------------------|----------------------------------------------|----------------------------|
 | id                | string                    | The MongoDB doc ID                           |                            |
-| number            | number                    | The admin assigned project number            | 15                         |
+| number?           | number                    | The admin assigned project number            | 15                         |
 | name              | string                    | The project name                             | A very cool project        |
 | client            | User[]                    | The project clients                          |                            |
 | description       | string                    | The description of the project               | asdssdasdasdaas            |
-| attachments       | Attachment[]              | Project attachments, limit of 5              |                            |
+| attachments?      | Attachment[]              | Project attachments, limit of 5              |                            |
 | status            | pending\|accepted\|rejected | The project status                           | pending                    |
 | semester          | Semester                  | The semester this project is related to      |                            |
 | published         | boolean                   | Whether or not the project is published      | false                      |
-| deadline          | timestamp                 | Latest date to publish this project          | 1 January 1970 at 00:00:00 |
+| deadline?         | timestamp                 | Latest date to publish this project          | 1 January 1970 at 00:00:00 |
 | timestamp         | timestamp                 | Time this project was created                | 1 January 1970 at 00:00:00 |
 | formResponse      | FormResponse              | The relation to the form response            |                            |
 
