@@ -14,7 +14,7 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 | email             | string                 | The email of the user       | johndoe@gmail.com |
 | password          | string                 | The password of the user    |                   |
 | role              | admin\|client\|student | The role of the user        | student           |
-| image             | Media                  | Optional profile image      |                   |
+| image?            | Media                  | Optional profile image      |                   |
 
 ## `Semester` collection
 
