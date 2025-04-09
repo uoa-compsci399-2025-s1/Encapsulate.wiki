@@ -46,24 +46,35 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 
 ## `Form` collection
 
+> [!NOTE]
+> Needs rework
+
+| Field             | Type                      | Description                                  | Example Value              |
+|-------------------|---------------------------|----------------------------------------------|----------------------------|
+| id                | string                    | The MongoDB doc ID                           |                            |
+| name              | string                    | The form name                                | CS Capstone form           |
+| description       | string                    | The form description                         | efhuieguishuifdhish        |
+| questions         | FormQuestion[]            | The list of form questions                   |                            |
+
+## `FormQuestion` collection
+
+Note that `FormQuestion.order` is in ascending order and 0-based index, i.e. `0` is the first question, `1` is the second...
+
+| Field             | Type                      | Description                                  | Example Value              |
+|-------------------|---------------------------|----------------------------------------------|----------------------------|
+| id                | string                    | The MongoDB doc ID                           |                            |
+| order             | number                    | The question ordering ascending order        | 0                          |
+| question          | string                    | The question                                 | How old are you???         |
+| description       | string                    | The question description                     | Enter an age, e.g. 18      |
+
+## `FormResponse` collection
+
+* Note that `QuestionResponse` is not a collection, it is just an `interface`. 
+
 | Field             | Type                      | Description                                  | Example Value              |
 |-------------------|---------------------------|----------------------------------------------|----------------------------|
 | id                | string                    | The MongoDB doc ID                           |                            |
 | name              | string                    | The project name                             | Encapsulate the best       |
-| client            | User[]                    | The list of project client                   |                            |
-| questions         | FormResponse[]            | The list of form questions                   |                            |
-
-## `FormQuestion` collection
-
-| Field             | Type                      | Description                                  | Example Value              |
-|-------------------|---------------------------|----------------------------------------------|----------------------------|
-| id                | string                    | The MongoDB doc ID                           |                            |
-| question          | string                    | The question                                 | How old are you???         |
-
-## `FormResponse` collection
-
-| Field             | Type                      | Description                                  | Example Value              |
-|-------------------|---------------------------|----------------------------------------------|----------------------------|
-| id                | string                    | The MongoDB doc ID                           |                            |
+| description       | string                    | The project name                             | Encapsulate the best       |
+| clients           | User[]                    | The list of project clients                  |                            |
 | questionResponses | QuestionResponse[]        | The list of question responses               |                            |
-
