@@ -75,6 +75,6 @@ Note that `FormQuestion.order` is in ascending order and 0-based index, i.e. `0`
 |-------------------|---------------------------|----------------------------------------------|----------------------------|
 | id                | string                    | The MongoDB doc ID                           |                            |
 | name              | string                    | The project name                             | Encapsulate the best       |
-| description       | string                    | The project name                             | Encapsulate the best       |
+| description       | string                    | The project description                      | To make capstone website   |
 | clients           | User[]                    | The list of project clients                  |                            |
 | questionResponses | QuestionResponse[]        | The list of question responses               |                            |
