@@ -67,6 +67,8 @@ Note that `FormQuestion.order` is in ascending order and 0-based index, i.e. `0`
 
 ## `FormResponse` collection
 
+`FormResponse` is a collection used to store initial client completed forms. Note that the created project stores this for admin purposes. 
+
 * Note that `QuestionResponse` is not a collection, it is just an `interface`. 
 
 | Field             | Type                      | Description                                  | Example Value              |
