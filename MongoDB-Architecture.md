@@ -46,9 +46,6 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 
 ## `Form` collection
 
-> [!NOTE]
-> Needs rework
-
 | Field             | Type                      | Description                                  | Example Value              |
 |-------------------|---------------------------|----------------------------------------------|----------------------------|
 | id                | string                    | The MongoDB doc ID                           |                            |
