@@ -1,4 +1,4 @@
-# Backend Architecture
+# Backend Stack
 
 We are using a headless backend framework, [Payload CMS](https://payloadcms.com). 
 
