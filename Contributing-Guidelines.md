@@ -34,6 +34,13 @@ Anyone is welcome to review code although please ensure that you are respectful 
 
 Please only merge the PR if you have the leading contributions, this ensures the merge credit goes towards you. 
 
+Also please ensure your branch is up to date! You can do this either by pressing the `Update branch` button on an outdated Pull Request, or you can run the following commands:
+
+1. git fetch origin main:main (update branch to latest)
+2. git merge main
+3. Run codegen commands (`pnpm generate:types`)
+4. Commit and Push
+
 ## Keeping a Clean Codebase
 
 We are using [`eslint`](https://eslint.org/docs/latest/) and [`prettier`](https://prettier.io/docs/) to ensure that our code is consistent and free of common errors. Your code will be checked against the guidelines in the `CI-Pipeline` process so it is recommended to have those plugins installed. 
@@ -51,3 +58,35 @@ Strongly encourage everyone to use [`JSDoc`](https://jsdoc.app/), this ensures t
  */
 export const add = (a: number, b: number) => a + b
 ```
+
+## Testing
+
+### Client
+
+We are using Storybook for visual testing, this allows for an approach towards modular components and makes testing a lot easier. Storybook lets us run a seperate test server (which runs locally) that allow us to view mocked pages, variations of components, and visually test our frontend without haven't to run the development server. This can be done with the `*.story.tsx` naming scheme. An example below was taken from the [official docs](https://storybook.js.org/docs/get-started/setup)
+
+```ts
+import type { Meta, StoryObj } from '@storybook/react';
+
+import { YourComponent } from './YourComponent';
+
+//👇 This default export determines where your story goes in the story list
+const meta: Meta<typeof YourComponent> = {
+  component: YourComponent,
+};
+
+export default meta;
+type Story = StoryObj<typeof YourComponent>;
+
+export const FirstStory: Story = {
+  args: {
+    //👇 The args you need here will depend on your component
+  },
+};
+```
+
+### Server
+
+We are using `Vitest` to test most of our logic. This indicates that we will need to test our services, endpoints, and any other layer that may contain logic.
+
+For tests, we should follow the `*.test.ts*` scheme, and as for mocks, we should follow the `*.mock.ts` scheme. 
