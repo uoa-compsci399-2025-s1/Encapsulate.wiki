@@ -29,12 +29,6 @@ This is planned at a later date.
 
 We have a variety of secrets in our repository. Take a look at our [environments namespace](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/blob/main/environment.d.ts).
 
-As for other secrets for deployment, they're listed below:
-
-`EC2_SSH_KEY` - The contents of the `.pem` file that you downloaded from Amazon EC2 / Lightsail
-`EC2_HOST` - The IP address (needs to be IPv4) of the instance used to host
-`EC2_USERNAME` - The username, should be `root`
-
 ### Action secrets
 
 `DISCORD_WEBHOOK_URL`: We have a web hook for notifications, to change this, head to Settings -> Secrets and variables -> Actions. 
