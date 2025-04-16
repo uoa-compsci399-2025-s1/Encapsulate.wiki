@@ -3,5 +3,7 @@ We are using PayloadCMS to manage the content of the website, as well as define 
 Our database is hosted with [MongoDB](https://www.mongodb.com) although we have plans to move this to an [AWS EC2 Instance](https://aws.amazon.com). 
 
 * [Payload CMS](https://payloadcms.com/)
+  * [Payloads Local API](https://payloadcms.com/docs/local-api/)
+  * [Payload Collections](https://payloadcms.com/docs/configuration/collections)
 * [Vitest](https://vitest.dev/)
 
