@@ -2,7 +2,7 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 ## Creating an EC2 instance
 
-**I highly recommend setting up an EC2 instance despite this being a lengthier process. **
+**I highly recommend setting up an EC2 instance despite this being a lengthier process.**
 
 1. Head over to the [EC2 section on AWS](https://aws.amazon.com/pm/ec2)
 2. Ensure that you are in the "**Asia Pacific (Sydney)**" server (this should be `ap-southeast-2`).
@@ -39,6 +39,9 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 9. Configure the storage to something reasonable such as `20 GiB`. 
 10. Launch Instance
+11. Head over to the Security Groups and edit the recently created one, change the inbound rules to allow for All traffic from "**Anywhere-IPv4**", this lets us connect to the server from anywhere across the world. 
+
+<img width="800" alt="Screenshot 2025-04-16 at 8 56 02 PM" src="https://github.com/user-attachments/assets/a06e575a-99bc-4c13-aa9f-06d000bd0dba" />
 
 ## Creating a Lightsail instance
 
