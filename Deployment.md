@@ -2,38 +2,9 @@
 
 We recommend hosting Encapsulate on [AWS Lightsail](https://lightsail.aws.amazon.com/) or [AWS EC2](https://aws.amazon.com/pm/ec2) for a low and fixed cost. 
 
-There are instructions for creating a [lightsail instance](#Creating-a-Lightsail-instance).
+There are instructions for creating a [lightsail instance](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/AWS-Deployment#creating-a-lightsail-instance).
 
-There are also instructions for creating an [EC2 instance](#Creating-an-EC2-instance).
-
-### Creating a Lightsail instance
-
-1. Head over to [AWS Lightsail](https://lightsail.aws.amazon.com/)
-2. Click "Create instance" to make a new host
-3. Make sure the "Instance location" is set to **Sydney** (`ap-southeast-2`)
-4. Pick **Linux/Unix** for the "Select a platform"
-5. Choose Ubuntu at the latest LTS (Long Term Support) version, at the time of writing this documentation, this is `24.04 LTS`
-6. Create or use an appropriate SSH key, e.g. `encapsulate_staging`, use a different format if this is for a different deployment. 
-
-<img width="810" alt="Screenshot 2025-04-15 at 7 56 54 PM" src="https://github.com/user-attachments/assets/f4bfb3a6-4bac-46e7-9529-fbb123d9ba2a" />
-
-7. To cut costs, under "Choose your instance plan", choose IPv6-only, the **$3.5 USD** base plan is sufficient. 
-8. Name the instance something relevant such as `encapsulate-staging`
-9. **Create instance**
-
-### Creating an EC2 instance
-
-**I highly recommend setting up an EC2 instance despite this being a lengthier process. **
-
-1. Head over to the [EC2 section on AWS](https://aws.amazon.com/pm/ec2)
-2. Ensure that you are in the "**Asia Pacific (Sydney)**" server, this should be `ap-southeast-2`.
-3. Click "**Launch instance**"
-4. Enter a good name, such as `Encapsulate Production`
-5. Select **Ubuntu** as the OS Image under "**Quick Start**"
-6. For instance type, we recommend `t3a.medium` which has a decent low cost and good specifications to host the application
-7. Select a key pair (either an existing one), or a new one. 
-
-<img width="924" alt="Screenshot 2025-04-16 at 7 35 36 PM" src="https://github.com/user-attachments/assets/1a33c70a-82f4-4f6e-a13f-c2bc148a9d08" />
+There are also instructions for creating an [EC2 instance](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/AWS-Deployment#creating-an-ec2-instance).
 
 ## Staging
 
