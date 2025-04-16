@@ -1,10 +1,8 @@
 ## Deploying and AWS Setup
 
-We recommend hosting Encapsulate on [AWS Lightsail](https://lightsail.aws.amazon.com/) or [AWS EC2](https://aws.amazon.com/pm/ec2) for a low and fixed cost. 
+We recommend hosting Encapsulate on [AWS EC2](https://aws.amazon.com/pm/ec2) or [AWS Lightsail](https://lightsail.aws.amazon.com/) for a low and budget friendly cost. 
 
-There are instructions for creating a [lightsail instance](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/AWS-Deployment#creating-a-lightsail-instance).
-
-There are also instructions for creating an [EC2 instance](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/AWS-Deployment#creating-an-ec2-instance).
+There are instructions for creating an [EC2 instance](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/AWS-Deployment#creating-an-ec2-instance), alternatively here are also instructions for creating a [lightsail server](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/AWS-Deployment#creating-a-lightsail-instance). 
 
 ## Staging
 
