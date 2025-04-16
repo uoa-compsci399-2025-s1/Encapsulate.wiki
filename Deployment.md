@@ -25,6 +25,9 @@ This is planned at a later date.
 
 > [!NOTE]
 > Please update the environment variables whenever the variables are changed. Also note that the variables in that file are for the repository, and not for actions. Other environment variables should be documented separately below. 
+>
+> You can do this by going to the "**Environments**" tab in the Github settings and filling out the "**Environment secrets**" with the respectful key and values. 
+> 
 > Please also update the CD-pipeline with any new secrets as those need to be deployed as well. 
 
 We have a variety of secrets in our repository. Take a look at our [environments namespace](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/blob/main/environment.d.ts).
