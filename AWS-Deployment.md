@@ -1,3 +1,5 @@
+The following Wiki contains instructions to create either an EC2 instance, or a Lightsail server. Commencing the server creation, you'll need to complete [the following steps to deploy the application](#Post-setup)
+
 ## Creating an EC2 instance
 
 **I highly recommend setting up an EC2 instance despite this being a lengthier process. **
@@ -55,3 +57,12 @@
 8. Name the instance something relevant such as `encapsulate-staging`
 9. **Create instance**
 
+## Post setup
+
+1. Head over to the Github settings to find the "**Environments**" tab, select either `staging`, or `production`, depending on your needs.
+2. Change or create the "**Environment Secrets**" listed below:
+  * `EC2_SSH_KEY` - The contents of the `.pem` file that you downloaded from Amazon EC2 / Lightsail
+  * `EC2_HOST` - The IP address (needs to be IPv4) of the instance used to host
+  * `EC2_USERNAME` - The username, should be `root`
+3. Over at the "**Actions**" tab of the repo, run the `Setup EC2 server` script, this enables root access, and installs dependencies such as `docker`. 
+**NOTE:** You only run this **once** for initialisation. 
