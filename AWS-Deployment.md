@@ -9,7 +9,7 @@
 
 3. Click "**Launch instance**"
 4. Enter a good name, such as `Encapsulate Production`
-5. Select **Ubuntu** as the OS Image under "**Quick Start**"
+5. Select **Ubuntu** as the OS Image under "**Quick Start**", the `LTS` at the time of this documentation is `24.04`. 
 
 <img width="150" alt="Screenshot 2025-04-16 at 7 41 20 PM" src="https://github.com/user-attachments/assets/62c9a05b-9169-46d6-aac6-43a32d2d1ee5" />
 
@@ -22,13 +22,21 @@
 <img width="800" alt="Screenshot 2025-04-16 at 7 35 36 PM" src="https://github.com/user-attachments/assets/1a33c70a-82f4-4f6e-a13f-c2bc148a9d08" />
 
 8. For network settings, theres a few steps to follow:
-  * Select a security group, use `launch-wizard` for this or one of your own VPCs. 
 
-<img width="500" alt="Screenshot 2025-04-16 at 7 47 10 PM" src="https://github.com/user-attachments/assets/d19cbcb0-3eb3-4dc0-ae65-ed85c15d266d" />
+  * Select a VPC (if there are no existing VPCs), I strongly recommend using "**create a new default VPC.**" as this reduces the amount of time required to setup subnets, route tables, and internet gateways. 
 
-  * Click "**Edit**" and set "**Auto-assign public IP**" to enable
+<img width="800" alt="Screenshot 2025-04-16 at 8 02 45 PM" src="https://github.com/user-attachments/assets/fbe45f1b-be08-4bd6-935d-ca090fb2172f" />
 
-<img width="576" alt="Screenshot 2025-04-16 at 7 47 40 PM" src="https://github.com/user-attachments/assets/63fc6e6a-a180-4025-8f8e-b5bd64a8d775" />
+<img width="500" alt="Screenshot 2025-04-16 at 8 02 31 PM" src="https://github.com/user-attachments/assets/2be05ac7-e9ec-4df7-ab0f-9c95ad5c49bf" />
+
+  * I recommend copying the settings below for best efficiency (`xxxxxxxxxxxxxxxxx` is a placeholder):
+  > [!NOTE]
+  > If you just created the VPC, you will need to press the reload icon next to the fields: **VPC, Subnet, and Common security groups**
+
+<img width="914" alt="Screenshot 2025-04-16 at 8 06 23 PM" src="https://github.com/user-attachments/assets/f9488f76-ac77-49a5-b17d-1b275a99dd7f" />
+
+9. Configure the storage to something reasonable such as `20 GiB`. 
+10. Launch Instance
 
 ## Creating a Lightsail instance
 
