@@ -18,7 +18,8 @@ git checkout -b <branch name>
 ```
 
 ## Pull requests
-You must create a pull request whenever you'd like to merge to the `main` branch. This makes sure that required workflows are completed to ensure a healthy `main` branch. This also allows for reverts in the case of an accidental merge. 
+
+You must create a pull request whenever you'd like to merge to the `main` branch. This makes sure that required workflows are completed to ensure a healthy `main` branch. This also allows for reverts in the case of an accidental merge. Please **only merge if all your checks pass**. 
 
 ### Commit guidelines
 
@@ -27,6 +28,8 @@ For good practice, it is recommended to use semantic commit messages, you can re
 ### Code review
 
 Always request a code review prior to merging to `main`! This ensures that any spottable errors are caught before they are merged. 
+
+Please review your code first, and reduce the amount of Copilot usage, this is because Copilot may copy and code smells that you have generated along the lines. Only use AI when you are confident in your code. 
 
 Anyone is welcome to review code although please ensure that you are respectful to other developers!
 
@@ -44,6 +47,10 @@ Also please ensure your branch is up to date! You can do this either by pressing
 ## Keeping a Clean Codebase
 
 We are using [`eslint`](https://eslint.org/docs/latest/) and [`prettier`](https://prettier.io/docs/) to ensure that our code is consistent and free of common errors. Your code will be checked against the guidelines in the `CI-Pipeline` process so it is recommended to have those plugins installed. 
+
+Also please follow the following convention when making folders or files. 
+
+For folders, please use `kebab-case`, and as for files, please use `PascalCase`. 
 
 **Documentation:**
 
