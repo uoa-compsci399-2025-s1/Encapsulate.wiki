@@ -52,9 +52,10 @@ Strongly encourage everyone to use [`JSDoc`](https://jsdoc.app/), this ensures t
 ```ts
 /**
  * Adds two numbers together
- * @param {number} a - The first number
- * @param {number} b - The second number
- * @returns {number} The sum of the two numbers
+ *
+ * @param {number} a The first number
+ * @param {number} b The second number
+ * @returns The sum of the two numbers
  */
 export const add = (a: number, b: number) => a + b
 ```
