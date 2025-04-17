@@ -1,8 +1,12 @@
+## How to contribute
+
+As this repository is a student lead repository, everyone will be new and learning. This indicates that we are prone towards making errors. That being said, it is still strongly recommended to ensure a clean and tidy workspace for all of us. This means to please take the effort to research any questions that are easy to find online, or to use [StackOverflow](https://stackoverflow.com), there are many links and resources in the other sections if this Wiki! 
+
 ## Creating an issue
 
 Please take a look at the issue templates in the [issue section](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/issues)!
 
-## Branch naming
+### Branch naming
 
 We'll follow the default convention of using: `<issue-number>-<name>`
 
@@ -33,9 +37,11 @@ Please review your code first, and reduce the amount of Copilot usage, this is b
 
 Anyone is welcome to review code although please ensure that you are respectful to other developers!
 
+As for code reviewing, your only purpose is to review the other persons code, please don't click update branch, or merge!
+
 ### Merging
 
-Please only merge the PR if you have the leading contributions, this ensures the merge credit goes towards you. 
+Please only merge the PR if you have the **leading contributions**, this ensures the merge credit goes towards you. 
 
 Also please ensure your branch is up to date! You can do this either by pressing the `Update branch` button on an outdated Pull Request, or you can run the following commands:
 
