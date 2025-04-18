@@ -104,3 +104,6 @@ export const FirstStory: Story = {
 We are using `Vitest` to test most of our logic. This indicates that we will need to test our services, endpoints, and any other layer that may contain logic.
 
 For tests, we should follow the `*.test.ts*` scheme, and as for mocks, we should follow the `*.mock.ts` scheme. 
+
+> [!NOTE]
+> You no longer need to import the `vitest` methods such as `it`, `describe`, `expect`, etc. This has been handled in the TS config. 
