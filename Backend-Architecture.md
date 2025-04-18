@@ -41,3 +41,11 @@ http://ec2-0-0-0-0.ap-southeast-2.compute.amazonaws.com:3000/api/auth/google/cal
 ```
 
 5. Copy the `Client ID` and `Client Secret`. 
+
+## JWT Authentication
+
+We are using [JWT](https://jwt.io/) which authenticates our users and passes user data alongside any additional information like `ClientAdditionalInfo` or the Google `access_token`. JWT tokens require a `JWT_SECRET` in our `.env` files. You can generate one with this:
+
+```
+node -e "console.log(crypto.randomBytes(64).toString('hex'))"
+```
