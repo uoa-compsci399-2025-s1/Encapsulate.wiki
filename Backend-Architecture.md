@@ -31,7 +31,7 @@ Since our repository has both the `client` and `server` all in the same `src` fo
 
 ```
 http://localhost:3000
-http://ec2-0-0-0-0.ap-southeast-2.compute.amazonaws.com:3000/
+http://ec2-0-0-0-0.ap-southeast-2.compute.amazonaws.com:3000
 ```
 
 5. You'll want to add the following Authorised redirect URIs:
