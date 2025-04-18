@@ -18,3 +18,26 @@ Since our repository has both the `client` and `server` all in the same `src` fo
   * `security`: this will be where we implement our proper middleware that restricts all the API endpoints
 * `test-config` - stores our mocks and any additional logic that aids our tests
   * `mocks`: objects that store mocked data so we don't need to copy and paste structures
+
+## Google OAuth Authentication
+
+1. To create a Google OAuth App, you'll need to head over to [Google Cloud Console](https://console.cloud.google.com/).
+
+2. Create a new project or use an existing project.
+
+3. Navigate to `APIs & Services` -> `Credentials` -> `+ Create Credentials` -> `OAuth Client ID`.
+
+4. You'll want to add the following Authorised JavaScript origins:
+
+```
+http://localhost:3000
+http://ec2-0-0-0-0.ap-southeast-2.compute.amazonaws.com:3000/
+```
+
+5. You'll want to add the following Authorised redirect URIs:
+```
+http://localhost:3000/api/auth/google/callback
+http://ec2-0-0-0-0.ap-southeast-2.compute.amazonaws.com:3000/api/auth/google/callback
+```
+
+5. Copy the `Client ID` and `Client Secret`. 
