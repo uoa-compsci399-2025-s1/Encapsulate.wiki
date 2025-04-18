@@ -56,7 +56,7 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 <img width="810" alt="Screenshot 2025-04-15 at 7 56 54 PM" src="https://github.com/user-attachments/assets/f4bfb3a6-4bac-46e7-9529-fbb123d9ba2a" />
 
-7. To cut costs, under "Choose your instance plan", choose IPv6-only, the **$3.5 USD** base plan is sufficient. 
+7. To cut costs, under "Choose your instance plan", choose the plan with IPv4, the **$15 USD** plan is recommended. 
 8. Name the instance something relevant such as `encapsulate-staging`
 9. **Create instance**
 
