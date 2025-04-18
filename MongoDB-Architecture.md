@@ -16,6 +16,17 @@ Take a look at [Payload Relationship](https://payloadcms.com/docs/fields/relatio
 | role              | admin\|client\|student | The role of the user        | student           |
 | image?            | Media                  | Optional profile image      |                   |
 
+### `ClientAdditionalInfo`
+
+Note that this is an extension of the `User` collection, this collection only applies towards users that have the `client` role. 
+
+| Field             | Type                   | Description                            | Example Value        |
+|-------------------|------------------------|----------------------------------------|----------------------|
+| id                | string                 | The MongoDB doc ID                     |                      |
+| client            | User                   | The client relation                    |                      |
+| introduction      | string                 | An introduction for the client         | Hello, i'm Jeffery.  |
+| affiliation       | string                 | A possible affiliation for the client  | Jeffery LTD.         |
+
 ## `Semester` collection
 
 | Field             | Type                   | Description                                  | Example Value              |
