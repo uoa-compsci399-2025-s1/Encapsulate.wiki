@@ -27,7 +27,7 @@ Note that this is an extension of the `User` collection, this collection only ap
 | introduction      | string                 | An introduction for the client         | Hello, i'm Jeffery.  |
 | affiliation       | string                 | A possible affiliation for the client  | Jeffery LTD.         |
 
-## `authentication` collection
+## `Authentication` collection
 
 | Field                    | Type      | Description                                  | Example Value                 |
 |--------------------------|-----------|----------------------------------------------|-------------------------------|
