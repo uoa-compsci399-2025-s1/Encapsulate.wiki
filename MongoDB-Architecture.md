@@ -27,6 +27,22 @@ Note that this is an extension of the `User` collection, this collection only ap
 | introduction      | string                 | An introduction for the client         | Hello, i'm Jeffery.  |
 | affiliation       | string                 | A possible affiliation for the client  | Jeffery LTD.         |
 
+## `authentication` collection
+
+| Field                    | Type      | Description                                  | Example Value                 |
+|--------------------------|-----------|----------------------------------------------|-------------------------------|
+| id                       | string    | The document ID                              |                               |
+| user                     | User      | The user that's related to this auth         |                               |
+| type                     | string    | The type of authentication used              | oauth                         |
+| provider                 | string    | The provider of the authentication used      | google                        |
+| providerAccountId        | string    | The google account id                        |                               |
+| refreshToken?            | string    | The refresh token of the user authentication |                               |
+| accessToken              | string    | The access token of the user authentication  |                               |
+| expiresAt                | number    | The expiration time of the access token      |                               |
+| tokenType?               | string    | The type of token                            |                               |
+| scope                    | string    | The scope of the token                       |                               |
+| idToken                  | string    | The id token of the user authentication      |                               |
+
 ## `Semester` collection
 
 | Field             | Type                   | Description                                  | Example Value              |
