@@ -24,8 +24,8 @@ Note that this is an extension of the `User` collection, this collection only ap
 |-------------------|------------------------|----------------------------------------|----------------------|
 | id                | string                 | The MongoDB doc ID                     |                      |
 | client            | User                   | The client relation                    |                      |
-| introduction      | string                 | An introduction for the client         | Hello, i'm Jeffery.  |
-| affiliation       | string                 | A possible affiliation for the client  | Jeffery LTD.         |
+| introduction?     | string                 | An introduction for the client         | Hello, i'm Jeffery.  |
+| affiliation?      | string                 | A possible affiliation for the client  | Jeffery LTD.         |
 
 ## `Authentication` collection
 
