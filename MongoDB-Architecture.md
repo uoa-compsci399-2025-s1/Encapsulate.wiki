@@ -49,7 +49,7 @@ Note that this is an extension of the `User` collection, this collection only ap
 |-------------------|------------------------|----------------------------------------------|----------------------------|
 | id                | string                 | The MongoDB doc ID                           |                            |
 | name              | string                 | The semester name                            | Semester 2, 2024           |
-| projects          | SemesterProject[]      | The list of projects in the current semester |                            |
+| description?      | string                 | The description of a semester                | Cool sem, join!            |
 | deadline          | timestamp              | Latest time for project submissions          | 1 January 1970 at 00:00:00 |
 | startDate         | timestamp              | The actual start date of a semester          | 1 January 1970 at 00:00:00 |
 | endDate           | timestamp              | The actual end date of a semester            | 1 January 1970 at 00:00:00 |
