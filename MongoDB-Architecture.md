@@ -109,6 +109,7 @@ Note that `FormQuestion.order` is in ascending order and 0-based index, i.e. `0`
 | description       | string                    | The question description                     | Enter an age, e.g. 18      |
 | fieldName         | string                    | The field name ID of this question           | final_presentation_confirm |
 | order             | number                    | The question ordering ascending order        | 0                          |
+| type?             | FormQuestionType          | The custom validation per field              | text                       |
 | required          | boolean                   | If the question is required or not           | true                       |
 
 ## `FormResponse` collection
