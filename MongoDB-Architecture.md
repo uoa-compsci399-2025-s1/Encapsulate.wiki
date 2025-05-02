@@ -95,7 +95,9 @@ Note that this is an extension of the `User` collection, this collection only ap
 |-------------------|---------------------------|----------------------------------------------|----------------------------|
 | id                | string                    | The MongoDB doc ID                           |                            |
 | name              | string                    | The form name                                | CS Capstone form           |
-| description       | string                    | The form description                         | efhuieguishuifdhish        |
+| description       | string                    | The form description                         | Very cool project          |
+| client            | User                      | The client that created this form submission |                            |
+| otherClients?     | User[]                    | Other clients that associate to this project |                            |
 | questions         | FormQuestion[]            | The list of form questions                   |                            |
 
 ## `FormQuestion` collection
