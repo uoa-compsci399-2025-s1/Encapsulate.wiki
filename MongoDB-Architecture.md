@@ -105,6 +105,7 @@ Note that `FormQuestion.order` is in ascending order and 0-based index, i.e. `0`
 | Field             | Type                      | Description                                  | Example Value              |
 |-------------------|---------------------------|----------------------------------------------|----------------------------|
 | id                | string                    | The MongoDB doc ID                           |                            |
+| fieldName         | string                    | The field name ID of this question           | final_presentation_confirm |
 | order             | number                    | The question ordering ascending order        | 0                          |
 | required          | boolean                   | If the question is required or not           | true                       |
 | question          | string                    | The question                                 | How old are you???         |
