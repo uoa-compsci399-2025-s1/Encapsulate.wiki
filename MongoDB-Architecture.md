@@ -95,10 +95,7 @@ Note that this is an extension of the `User` collection, this collection only ap
 |-------------------|---------------------------|----------------------------------------------|----------------------------|
 | id                | string                    | The MongoDB doc ID                           |                            |
 | name              | string                    | The form name                                | CS Capstone form           |
-| description       | string                    | The form description                         | Very cool project          |
-| client            | User                      | The client that created this form submission |                            |
-| otherClients?     | User[]                    | Other clients that associate to this project |                            |
-| questions         | FormQuestion[]            | The list of form questions                   |                            |
+| description       | string                    | The form description                         | What do you want           |
 
 ## `FormQuestion` collection
 
@@ -125,5 +122,6 @@ Note that `FormQuestion.order` is in ascending order and 0-based index, i.e. `0`
 | id                | string                    | The MongoDB doc ID                           |                            |
 | name              | string                    | The project name                             | Encapsulate the best       |
 | description       | string                    | The project description                      | To make capstone website   |
-| clients           | User[]                    | The list of project clients                  |                            |
+| client            | User                      | The client that created this form submission |                            |
+| otherClients?     | User[]                    | Other clients that associate to this project |                            |
 | questionResponses | QuestionResponse[]        | The list of question responses               |                            |
