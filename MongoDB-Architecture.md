@@ -44,7 +44,6 @@ Note that this is an extension of the `User` collection, this collection only ap
 | id                       | string    | The document ID                              |                               |
 | email                    | string    | The user email that's related to this auth   | jeffery@gmail.com             |
 | password?                | string    | The hashed password                          | edfihefeuhieuhfuheifhe        |
-| type                     | string    | The type of authentication used              | oauth|password                |
 | provider?                | string    | The provider of the authentication used      | google                        |
 | providerAccountId?       | string    | The google account id                        |                               |
 | refreshToken?            | string    | The refresh token of the user authentication |                               |
