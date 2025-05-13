@@ -14,6 +14,7 @@ Since our repository has both the `client` and `server` all in the same `src` fo
   * `collections`: the Payload local api models of our data
   * `services`: `classes` that directly interact with our database, our API endpoints consume these services
 * `business-layer` - stores access and security. 
+  * `middleware`: the folder to store any auth middleware that's used in routes
   * `access`: essentially our Payload local API middleware, controls CRUD access to the Payload API
   * `security`: this will be where we implement our proper middleware that restricts all the API endpoints
 * `test-config` - stores our mocks and any additional logic that aids our tests
