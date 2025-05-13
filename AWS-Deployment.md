@@ -15,7 +15,7 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 <img width="150" alt="Screenshot 2025-04-16 at 7 41 20 PM" src="https://github.com/user-attachments/assets/62c9a05b-9169-46d6-aac6-43a32d2d1ee5" />
 
-6. For instance type, we recommend `t3a.medium` which has a decent low cost and good specifications to host the application
+6. For instance type, a minimum of `t2.medium` is recommended(decent low cost and good specifications to host the application in `staging`), although for better performance and production traffic, `t2.large` is recommended. 
 
 <img width="800" alt="Screenshot 2025-04-16 at 7 42 00 PM" src="https://github.com/user-attachments/assets/2f988326-8aa1-4dc4-994d-7248f826f072" />
 
@@ -37,7 +37,7 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 <img width="914" alt="Screenshot 2025-04-16 at 8 06 23 PM" src="https://github.com/user-attachments/assets/f9488f76-ac77-49a5-b17d-1b275a99dd7f" />
 
-9. Configure the storage to something reasonable such as `20 GiB`. 
+9. Configure the storage to something reasonable such as `15 GiB`. 
 10. Launch Instance
 11. Head over to the Security Groups and edit the recently created one, change the inbound rules to allow for All traffic from "**Anywhere-IPv4**", this lets us connect to the server from anywhere across the world. 
 
@@ -45,7 +45,7 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 ## Creating a Lightsail instance
 
-**NEEDS UPDATING**
+I don't recommend AWS Lightsail although for ease of setup and the beginner friendliness, this is an easier way of deployment. 
 
 1. Head over to [AWS Lightsail](https://lightsail.aws.amazon.com/)
 2. Click "Create instance" to make a new host
@@ -56,9 +56,10 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 <img width="810" alt="Screenshot 2025-04-15 at 7 56 54 PM" src="https://github.com/user-attachments/assets/f4bfb3a6-4bac-46e7-9529-fbb123d9ba2a" />
 
-7. To cut costs, under "Choose your instance plan", choose the plan with IPv4, the **$15 USD** plan is recommended. 
+7. To cut costs, under "Choose your instance plan", choose the plan with IPv4, a plan with at least 4GB of ram is recommended. 
 8. Name the instance something relevant such as `encapsulate-staging`
 9. **Create instance**
+10. Follow post setup instructions
 
 ## Post setup
 
@@ -67,5 +68,7 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
   * `EC2_SSH_KEY` - The contents of the `.pem` file that you downloaded from Amazon EC2 / Lightsail
   * `EC2_HOST` - The IP address (needs to be IPv4) of the instance used to host
   * `EC2_USERNAME` - The username, should be `root`
-3. Over at the "**Actions**" tab of the repo, run the `Setup EC2 server` script, this enables root access, and installs dependencies such as `docker`. 
+3. Over at the "**Actions**" tab of the repo, run the `Setup EC2 server` script, this enables root access, and installs dependencies such as `docker-compose`. Ensure that the correct environment has been selected. 
 **NOTE:** You only run this **once** for initialisation. 
+
+<img width="810" alt="image" src="https://github.com/user-attachments/assets/d245b255-f1a8-4248-b63d-4b99a7eb4949" />
