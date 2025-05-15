@@ -34,3 +34,25 @@ We have a variety of secrets in our repository. Take a look at our [environments
 
 `DISCORD_WEBHOOK_URL`: We have a web hook for notifications, to change this, head to Settings -> Secrets and variables -> Actions. 
 
+### Deployment debugging
+
+```sh
+# Install nvm
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
+
+# Use NVM to install node and Corepack to install PNPM
+nvm install
+nvm use
+corepack enable pnpm
+
+# Install deps
+pnpm i
+
+# Used to remove all docker cache and reinstall
+docker-compose down --rmi all --volumes --remove-orphans
+
+# Restart
+docker-compose up -d --build
+```
