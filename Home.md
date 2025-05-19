@@ -6,3 +6,4 @@ To test out our website or see how deployment works, please visit [this page](ht
 
 As for guidelines, please review [this page](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/Contributing-Guidelines)
 
+Documentation covered by: [Jeffery Ji](https://github.com/jeffplays2005)
