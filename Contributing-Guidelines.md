@@ -66,8 +66,8 @@ Strongly encourage everyone to use [`JSDoc`](https://jsdoc.app/), this ensures t
 /**
  * Adds two numbers together
  *
- * @param {number} a The first number
- * @param {number} b The second number
+ * @param a The first number
+ * @param b The second number
  * @returns The sum of the two numbers
  */
 export const add = (a: number, b: number) => a + b
