@@ -1,4 +1,4 @@
-The following Wiki contains instructions to create either an EC2 instance, or a Lightsail server. Commencing the server creation, you'll need to complete [the following steps to deploy the application](#Post-setup)
+The following Wiki contains instructions to create either an EC2 instance, or a Lightsail server. I highly recommend using a Static IP address as well for the instance for future use such as setting up Cloudflare. Commencing the server creation, you'll need to complete [the following steps to deploy the application](#Post-setup)
 
 ## Creating an EC2 instance
 
