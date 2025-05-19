@@ -11,13 +11,13 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 3. Click "**Launch instance**"
 4. Enter a good name, such as `Encapsulate Production`
-5. Select **Ubuntu** as the OS Image under "**Quick Start**", the `LTS` at the time of this documentation is `24.04`. 
+5. Select **Ubuntu** as the OS Image under "**Quick Start**", the `LTS` at the time of this documentation is `24.04`.  
 
-<img width="150" alt="Screenshot 2025-04-16 at 7 41 20 PM" src="https://github.com/user-attachments/assets/62c9a05b-9169-46d6-aac6-43a32d2d1ee5" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/1a7a482e-b510-43f4-853e-108123ad9193" />
 
-6. For instance type, a minimum of `t2.medium` is recommended(decent low cost and good specifications to host the application in `staging`), although for better performance and production traffic, `t2.large` is recommended. 
+6. For instance type, a minimum of `t2.small` is recommended(decent low cost and good specifications to host the application in `staging`), although for better performance and production traffic, `t2.medium` is recommended. 
 
-<img width="800" alt="Screenshot 2025-04-16 at 7 42 00 PM" src="https://github.com/user-attachments/assets/2f988326-8aa1-4dc4-994d-7248f826f072" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d2a6677e-c367-41e9-893d-f9385fc05592" />
 
 7. Select a key pair (either an existing one), or a new one. 
 
@@ -37,7 +37,10 @@ The following Wiki contains instructions to create either an EC2 instance, or a 
 
 <img width="914" alt="Screenshot 2025-04-16 at 8 06 23 PM" src="https://github.com/user-attachments/assets/f9488f76-ac77-49a5-b17d-1b275a99dd7f" />
 
-9. Configure the storage to something reasonable such as `15 GiB`. 
+9. Configure the storage to something reasonable such as `20 GiB`. 
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/a8cbf132-c944-4b51-998d-f0cb2a80cea2" />
+
 10. Launch Instance
 11. Head over to the Security Groups and edit the recently created one, change the inbound rules to allow for All traffic from "**Anywhere-IPv4**", this lets us connect to the server from anywhere across the world. 
 
@@ -60,6 +63,38 @@ I don't recommend AWS Lightsail although for ease of setup and the beginner frie
 8. Name the instance something relevant such as `encapsulate-staging`
 9. **Create instance**
 10. Follow post setup instructions
+
+## Setting up an Elastic IP
+
+Elastic IPs are useful during deployment, especially when using a provider such as Cloudflare, you want your IP to be static. 
+
+1. Search and find the `Elastic IPs` option for EC2 feature
+
+<img width="669" alt="image" src="https://github.com/user-attachments/assets/719db980-7ed3-446d-8e88-d608e9159e9d" />
+
+2. Click "Allocate Elastic IP address"
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/71c9bf43-f877-4c16-8ada-09836cc11ee1" />
+
+3. Click "Allocate", there is no need to change any settings, although ensure you're in the "**Asia Pacific (Sydney)**" region. 
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/a9ae78c8-eb73-4d94-961b-e23d6afb0db2" />
+
+4. Once that has been created, click "Associate Elastic IP Address"
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/8b93d846-1b4c-4e88-886c-a43b3ea94532" />
+
+5. Assign the Elastic IP Address to the correct `Instance`
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/525edca2-2c82-4f4d-88fa-fd671f2f8b20" />
+
+6. Select the Private IP Address
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/210faf84-facc-4df9-a4b3-a37d86ed756a" />
+
+7. Click "**Associate**", you should obtain a static IP like the following: `54.x.x.x`. You can use this for future reference!
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/cb624fa7-9562-4ec1-8de2-7945d1b2dae1" />
 
 ## Post setup
 
