@@ -52,6 +52,22 @@ http://ec2-0-0-0-0.ap-southeast-2.compute.amazonaws.com:3000/api/auth/google/cal
 
 We are using [JWT](https://jwt.io/) which authenticates our users and passes user data alongside any additional information like `ClientAdditionalInfo` or the Google `access_token`. JWT tokens require a `JWT_SECRET` in our `.env` files. You can generate one with this:
 
-```
+```bash
 node -e "console.log(crypto.randomBytes(64).toString('hex'))"
+```
+
+## Payload Secret
+
+A secure, unguessable string that Payload will use for any encryption workflows - for example, password salt / hashing. You can generate one using the following command:
+
+For staging:
+
+```bash
+node -e "console.log(crypto.randomBytes(12).toString('hex'))"
+```
+
+For production (a longer string would be recommended):
+
+```bash
+node -e "console.log(crypto.randomBytes(32).toString('hex'))"
 ```
