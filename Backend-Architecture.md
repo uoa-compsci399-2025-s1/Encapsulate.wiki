@@ -30,6 +30,11 @@ Since our repository has both the `client` and `server` all in the same `src` fo
 
 4. You'll want to add the following Authorised JavaScript origins:
 
+> [!IMPORTANT]
+> These origins depends on if you are setting up for **Staging** or **Production**. As for production, you should **only be** entering the production URL. Same goes for the Authorised redirect URIs. 
+> 
+> i.e. https://compsci399.com. 
+
 ```
 http://localhost:3000
 http://ec2-0-0-0-0.ap-southeast-2.compute.amazonaws.com:3000
