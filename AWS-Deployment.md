@@ -96,6 +96,8 @@ Elastic IPs are useful during deployment, especially when using a provider such 
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/cb624fa7-9562-4ec1-8de2-7945d1b2dae1" />
 
+## Creating an S3 Bucket for CMS
+
 ## Post setup
 
 1. Head over to the Github settings to find the "**Environments**" tab, select either `staging`, or `production`, depending on your needs.
