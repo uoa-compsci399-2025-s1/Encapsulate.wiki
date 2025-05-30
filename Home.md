@@ -14,6 +14,18 @@ As for guidelines, please review [this page](https://github.com/uoa-compsci399-2
 
 Take a look at the deployment page [here](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/Deployment). 
 
-## Credits
+## Meet the Team
 
-Documentation written by: [Jeffery Ji](https://github.com/jeffplays2005)
+[Eric Zheng](https://www.linkedin.com/in/eric-zheng-nz/): Facilitator
+
+[Jeffery Ji](https://www.linkedin.com/in/jefferyji/): Technical Lead
+
+[JooHui Lee](https://www.linkedin.com/in/joohui-lee): UI/UX Lead
+
+[Bethany Yates](https://www.linkedin.com/in/bethany-yates-9907651a9/): Frontend Lead
+
+[Dennis Hu](https://www.linkedin.com/in/dennishu811/): Backend Lead
+
+[Sheena Lin](https://www.linkedin.com/in/enshean/): DevOps Lead
+
+#### Documentation written by: [Jeffery Ji](https://github.com/jeffplays2005)
