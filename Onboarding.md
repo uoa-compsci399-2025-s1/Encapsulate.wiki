@@ -26,8 +26,6 @@ git clone git@github.com:uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8.
 
 ## Installing Node.js and PNPM
 
-**We are using Node version `v22.14.0` LTS**
-
 It is recommended to use Volta or NVM to manage your Node version. You can install it here:
 
 - [Volta](https://docs.volta.sh/guide/getting-started#windows-installation)
