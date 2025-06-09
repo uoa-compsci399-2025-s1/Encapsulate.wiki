@@ -1,4 +1,4 @@
-The following Wiki contains instructions to create either an EC2 instance, or a Lightsail server. I highly recommend using a Static IP address as well for the instance for future use such as setting up Cloudflare. Commencing the server creation, you'll need to complete [the following steps to deploy the application](#Post-setup)
+The following Wiki contains instructions to create either an EC2 instance, or a Lightsail server. I highly recommend using a Static IP address as well for the instance for future use such as setting up Cloudflare. Commencing the server creation, you'll need to complete [the following steps to deploy the application](#Post-setup). 
 
 ## Creating an EC2 instance
 
@@ -65,6 +65,9 @@ I don't recommend AWS Lightsail although for ease of setup and the beginner frie
 10. Follow post setup instructions
 
 ## Setting up an Elastic IP
+
+> [!NOTE]
+> Ensure that this IP is set up correctly within Cloudflare in the event of a change. 
 
 Elastic IPs are useful during deployment, especially when using a provider such as Cloudflare, you want your IP to be static. 
 
