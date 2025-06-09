@@ -17,7 +17,7 @@ Alternatively, you may manually deploy it in the [Actions tab](https://github.co
 
 ## Production
 
-This is planned at a later date. 
+Production must be manually deployed via the [CD Pipeline](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/actions/workflows/cd-pipeline.yml). Ensure that the environment is set to `production`, opposed to the `staging` environment. 
 
 ## Secrets
 
@@ -37,7 +37,7 @@ We have a variety of secrets in our repository. Take a look at our [environments
 ### Deployment debugging
 
 ```sh
-# Install nvm
+# Install Node Version Manager (NVM)
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
 export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
