@@ -2,17 +2,17 @@ Welcome to the Encapsulate's wiki!
 
 ## Onboarding and General Information
 
-For onboarding: visit [this page](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/onboarding)
+For onboarding: visit [this page](https://github.com/uoa-compsci399-2025-s1/Encapsulate/wiki/onboarding)
 
-For our architectures, take a look at both our [frontend](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/Frontend-Architecture) and [backend](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/Backend-Architecture) wiki pages! You can view the database schema in our [MongoDB Architecture page](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/MongoDB-Architecture).
+For our architectures, take a look at both our [frontend](https://github.com/uoa-compsci399-2025-s1/Encapsulate/wiki/Frontend-Architecture) and [backend](https://github.com/uoa-compsci399-2025-s1/Encapsulate/wiki/Backend-Architecture) wiki pages! You can view the database schema in our [MongoDB Architecture page](https://github.com/uoa-compsci399-2025-s1/Encapsulate/wiki/MongoDB-Architecture).
 
-To test out our website or see how deployment works, please visit [this page](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/Deployment)
+To test out our website or see how deployment works, please visit [this page](https://github.com/uoa-compsci399-2025-s1/Encapsulate/wiki/Deployment)
 
-As for guidelines, please review [this page](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/Contributing-Guidelines)
+As for guidelines, please review [this page](https://github.com/uoa-compsci399-2025-s1/Encapsulate/wiki/Contributing-Guidelines)
 
 ## Deployment
 
-Take a look at the deployment page [here](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-8/wiki/Deployment). 
+Take a look at the deployment page [here](https://github.com/uoa-compsci399-2025-s1/Encapsulate/wiki/Deployment). 
 
 ## Meet the Team
 
